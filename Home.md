@@ -47,5 +47,50 @@ Las grabaciones se digitalizaron a 360 muestras por segundo por canal con una re
 
  * Duraciones normalmente menores o iguales a 0,40 segundos para los hombres y 0,44 segundos para las mujeres.
 ### **Clasficación de señales ECG**
+![](https://github.com/anderson-ardila/ai-edge-computing/blob/master/se%C3%B1alesEcg.png)
 
-![](https://drive.google.com/file/d/1xhvP23pPB9P6D_50N-o8pToF2_vdH_5m/view?usp=sharing)
+* **Supraventricular premature** Los latidos prematuros supraventriculares son contracciones auriculares desencadenadas por focos ectópicos en lugar del nodo sinoauricular . Surgen dentro de las aurículas (latidos prematuros auriculares) o, a través de la conducción retrógrada, en el nódulo auriculoventricular (latidos prematuros de unión). Se pueden encontrar latidos prematuros en individuos sanos, así como en pacientes con enfermedades cardíacas subyacentes. 
+
+* **Premature VC** Las contracciones ventriculares prematuras (PVC) son latidos cardíacos adicionales que comienzan en una de las dos cámaras de bombeo inferiores (ventrículos). Estos latidos adicionales interrumpen su ritmo cardíaco regular, a veces causando que sienta un aleteo o un latido omitido en su pecho.
+
+* **Fusion Beat** Un latido de fusión ocurre cuando un impulso supraventricular y un ventricular coinciden para producir un complejo híbrido. Indica que hay dos focos de células marcapasos disparando simultáneamente: un marcapasos supraventricular
+
+## **Machine Learning**
+Existe un dataset para entrenamiento y otro para pruebas.
+### **Modelos de aprendizaje**
+* **Boosting usando Decision Tree**
+
+`bdt =  AdaBoostClassifier(DecisionTreeClassifier(max_depth=20),
+                               random_state=0)`
+
+`bdt.fit(features,labels)`
+* **Boosting usando RandomForest**
+
+`brf = AdaBoostClassifier(RandomForestClassifier(),
+                               random_state=0)`
+
+`brf.fit(features,labels)`
+
+* **AdaBoost:** es un algoritmo que puede ser utilizado junto con otros algoritmos de aprendizaje para mejorar su rendimiento. AdaBoost funciona eligiendo un algoritmo base y mejorándolo iterativamente al tomar en cuenta los casos incorrectamente clasificados en el conjunto de entrenamiento. En AdaBoost asignamos pesos iguales a todos los ejemplos de entrenamiento y elegimos un algoritmo base. En cada paso de iteración, aplicamos el algoritmo base al conjunto de entrenamiento y aumentamos los pesos de los ejemplos incorrectamente clasificados. Iteramos n veces, cada vez aplicando el algoritmo base en el conjunto de entrenamiento con pesos actualizados.
+
+* **Decision Tree:** Un árbol de decisiones es una herramienta de soporte de decisiones que utiliza un gráfico o modelo de decisiones en forma de árbol y sus posibles consecuencias, incluidos los resultados de eventos fortuitos, los costos de recursos y la utilidad. Es una forma de mostrar un algoritmo que solo contiene sentencias de control condicional.
+
+![](https://res.cloudinary.com/practicaldev/image/fetch/s--NFD01EmD--/c_limit%2Cf_auto%2Cfl_progressive%2Cq_auto%2Cw_880/https://cdn-images-1.medium.com/max/720/1%2AWerHJ14JQAd3j8ASaVjAhw.jpeg)
+
+* **Random Forest:** Random Forest, como su nombre lo indica, consiste en una gran cantidad de árboles de decisión individuales que operan como un conjunto . Cada árbol individual en el bosque aleatorio escupe una predicción de clase y la clase con más votos se convierte en la predicción de nuestro modelo.
+
+![](https://miro.medium.com/max/526/1*VHDtVaDPNepRglIAv72BFg.jpeg)
+
+## **Comunicación usando MQTT**
+* **MQTT:** MQTT es un protocolo de conectividad máquina a máquina (M2M) / "Internet de las cosas". Fue diseñado como un transporte de mensajes de publicación / suscripción extremadamente ligero. Es útil para conexiones con ubicaciones remotas donde se requiere una pequeña huella de código y / o el ancho de banda de la red es muy importante.
+
+![](https://www.securityartwork.es/wp-content/uploads/2019/02/MQTT_img02-740x436.png)
+
+# **Referencias**
+[1]"MQTT", Mqtt.org, 2020. [Online]. Available: http://mqtt.org/. [Accessed: 28- Feb- 2020].
+[2]T. Yiu, "Understanding Random Forest", Medium, 2020. [Online]. Available: https://towardsdatascience.com/understanding-random-forest-58381e0602d2. [Accessed: 28- Feb- 2020].
+[3]R. Brid, "Decision Trees — A simple way to visualize a decision", Medium, 2020. [Online]. Available: https://medium.com/greyatom/decision-trees-a-simple-way-to-visualize-a-decision-dc506a403aeb. [Accessed: 28- Feb- 2020].
+[4]R. Briega, "Boosting en Machine Learning con Python", Relopezbriega.github.io, 2020. [Online]. Available: https://relopezbriega.github.io/blog/2017/06/10/boosting-en-machine-learning-con-python/. [Accessed: 28- Feb- 2020].
+[5]"Normal ECG", Elentra.healthsci.queensu.ca, 2020. [Online]. Available: https://elentra.healthsci.queensu.ca/assets/modules/ECG/normal_ecg.html. [Accessed: 28- Feb- 2020].
+[6]"Supraventricular premature beats – Knowledge for medical students and physicians", Amboss.com, 2020. [Online]. Available: https://www.amboss.com/us/knowledge/Supraventricular_premature_beats. [Accessed: 28- Feb- 2020].
+[7]"Premature ventricular contractions (PVCs) - Symptoms and causes", Mayo Clinic, 2020. [Online]. Available: https://www.mayoclinic.org/diseases-conditions/premature-ventricular-contractions/symptoms-causes/syc-20376757. [Accessed: 28- Feb- 2020]
