@@ -84,6 +84,70 @@ Existe un dataset para entrenamiento y otro para pruebas.
 ## **Comunicación usando MQTT**
 * **MQTT:** MQTT es un protocolo de conectividad máquina a máquina (M2M) / "Internet de las cosas". Fue diseñado como un transporte de mensajes de publicación / suscripción extremadamente ligero. Es útil para conexiones con ubicaciones remotas donde se requiere una pequeña huella de código y / o el ancho de banda de la red es muy importante.
 
+### **Cliente:**
+Puede usar la clase de cliente como una instancia, dentro de una clase o mediante subclases. El flujo de uso general es el siguiente:
+
+* Crear una instancia de cliente
+* Conéctese a un intermediario utilizando una de las funciones `connect*()`
+* Llame a una de las funciones de `loop*()` para mantener el flujo de tráfico de red con el intermediario
+* Use `subscribe()` para suscribirse a un tema y recibir mensajes
+* Use `publish()` para publicar mensajes en el corredor
+* Use `disconnect()` para desconectarse del corredor
+
+### **Código en Python**
+
+`import ssl`
+
+`import sys`
+
+`import paho.mqtt.client`
+
+`import json`
+
+`import pickle`
+
+`def on_connect(client, userdata, flags, rc):`
+
+   `print('connected (%s)' % client._client_id)`
+
+   `client.subscribe(topic='IOT', qos=2)`
+
+    
+`def on_message(client, userdata, message):`
+
+   `print('------------------------------')`
+
+   `print('topic: %s' % message.topic)`
+
+   `print('payload: %s' % message.payload)`
+
+   `print('qos: %d' % message.qos)`
+
+   `m_in=json.loads(message.payload) #decode json data`
+
+    
+`def on_publish(client,userdata,result):`             #create function for callback
+
+   `print("data published \n")`
+
+   `print(result)`
+
+    
+
+
+`client = paho.mqtt.client.Client(client_id='IA', clean_session=False)`
+
+`client.on_connect = on_connect`
+
+`client.on_message = on_message`
+
+`client.on_publish = on_publish`
+
+`client.connect(host='127.0.0.1', port=1883)`
+
+`client.loop_forever()`
+
+
 ![](https://www.securityartwork.es/wp-content/uploads/2019/02/MQTT_img02-740x436.png)
 
 # **Referencias**
