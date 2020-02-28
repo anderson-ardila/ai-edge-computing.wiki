@@ -88,9 +88,15 @@ Existe un dataset para entrenamiento y otro para pruebas.
 
 # **Referencias**
 [1]"MQTT", Mqtt.org, 2020. [Online]. Available: http://mqtt.org/. [Accessed: 28- Feb- 2020].
+
 [2]T. Yiu, "Understanding Random Forest", Medium, 2020. [Online]. Available: https://towardsdatascience.com/understanding-random-forest-58381e0602d2. [Accessed: 28- Feb- 2020].
+
 [3]R. Brid, "Decision Trees — A simple way to visualize a decision", Medium, 2020. [Online]. Available: https://medium.com/greyatom/decision-trees-a-simple-way-to-visualize-a-decision-dc506a403aeb. [Accessed: 28- Feb- 2020].
+
 [4]R. Briega, "Boosting en Machine Learning con Python", Relopezbriega.github.io, 2020. [Online]. Available: https://relopezbriega.github.io/blog/2017/06/10/boosting-en-machine-learning-con-python/. [Accessed: 28- Feb- 2020].
+
 [5]"Normal ECG", Elentra.healthsci.queensu.ca, 2020. [Online]. Available: https://elentra.healthsci.queensu.ca/assets/modules/ECG/normal_ecg.html. [Accessed: 28- Feb- 2020].
+
 [6]"Supraventricular premature beats – Knowledge for medical students and physicians", Amboss.com, 2020. [Online]. Available: https://www.amboss.com/us/knowledge/Supraventricular_premature_beats. [Accessed: 28- Feb- 2020].
+
 [7]"Premature ventricular contractions (PVCs) - Symptoms and causes", Mayo Clinic, 2020. [Online]. Available: https://www.mayoclinic.org/diseases-conditions/premature-ventricular-contractions/symptoms-causes/syc-20376757. [Accessed: 28- Feb- 2020]
