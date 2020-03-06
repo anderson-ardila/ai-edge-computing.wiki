@@ -1,6 +1,7 @@
 # **Diagrama de arquitectura**
 
-![](https://drive.google.com/file/d/1-Dw1jWPdVtSGWmeac4hNIFHZGBCSDEOd/view?usp=sharing)
+![](https://drive.google.com/open?id=1-Dw1jWPdVtSGWmeac4hNIFHZGBCSDEOd)
+
 
 # **Dataset**
 
