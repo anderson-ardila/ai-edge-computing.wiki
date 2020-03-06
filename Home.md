@@ -1,6 +1,6 @@
 # **Diagrama de arquitectura**
 
-![](https://drive.google.com/open?id=1-Dw1jWPdVtSGWmeac4hNIFHZGBCSDEOd)
+![](https://github.com/anderson-ardila/ai-edge-computing/blob/master/Diagrama%20de%20actividades.png?raw=true)
 
 # **Dataset**
 
