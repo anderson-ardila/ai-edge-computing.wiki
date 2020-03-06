@@ -1,3 +1,7 @@
+# **Diagrama de arquitectura**
+
+![](https://drive.google.com/file/d/1-Dw1jWPdVtSGWmeac4hNIFHZGBCSDEOd/view?usp=sharing)
+
 # **Dataset**
 
 La base de datos de arritmia MIT-BIH contiene 48 extractos de media hora de registros de ECG ambulatorios de dos canales, obtenidos de 47 sujetos estudiados por el Laboratorio de arritmia de BIH entre 1975 y 1979. Se seleccionaron 23 registros al azar de un conjunto de 4000 24 registros de ECG ambulatorios por hora recopilados de una población mixta de pacientes hospitalizados (alrededor del 60%) y pacientes ambulatorios (alrededor del 40%) en el Hospital Beth Israel de Boston; Las 25 grabaciones restantes se seleccionaron del mismo conjunto para incluir arritmias menos comunes pero clínicamente significativas que no estarían bien representadas en una pequeña muestra aleatoria.
