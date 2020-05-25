@@ -63,6 +63,7 @@ Las grabaciones se digitalizaron a 360 muestras por segundo por canal con una re
 
 ## **Machine Learning**
 Existe un dataset para entrenamiento y otro para pruebas.
+Se recibe una señal ECG que es enviada por el módulo de IoT. La señal recibida es normalizada escogiendo el valor máximo absoluto y dividiendo todos los valores de la señal por este número. La señal se normaliza para que los valores queden entre 0 y 1, de esta manera la máquina puede realizar una mejor predicción.
 ### **Modelos de aprendizaje**
 * **Boosting usando Decision Tree**
 
