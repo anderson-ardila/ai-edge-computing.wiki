@@ -70,12 +70,6 @@ Existe un dataset para entrenamiento y otro para pruebas.
                                random_state=0)`
 
 `bdt.fit(features,labels)`
-* **Boosting usando RandomForest**
-
-`brf = AdaBoostClassifier(RandomForestClassifier(),
-                               random_state=0)`
-
-`brf.fit(features,labels)`
 
 * **AdaBoost:** es un algoritmo que puede ser utilizado junto con otros algoritmos de aprendizaje para mejorar su rendimiento. AdaBoost funciona eligiendo un algoritmo base y mejorándolo iterativamente al tomar en cuenta los casos incorrectamente clasificados en el conjunto de entrenamiento. En AdaBoost asignamos pesos iguales a todos los ejemplos de entrenamiento y elegimos un algoritmo base. En cada paso de iteración, aplicamos el algoritmo base al conjunto de entrenamiento y aumentamos los pesos de los ejemplos incorrectamente clasificados. Iteramos n veces, cada vez aplicando el algoritmo base en el conjunto de entrenamiento con pesos actualizados.
 
