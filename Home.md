@@ -67,7 +67,7 @@ Se recibe una señal ECG que es enviada por el módulo de IoT. La señal recibid
 ![](https://www.degruyter.com/view/journals/cdbme/2/1/graphic/j_cdbme-2016-0054_fig_001.jpg)
 
 A continuación verá una imagen de la señal ECG que es recibida y la predicción que realiza el algoritmo:
-![](https://www.degruyter.com/view/journals/cdbme/2/1/graphic/j_cdbme-2016-0054_fig_001.jpg)
+![](https://github.com/anderson-ardila/ai-edge-computing/blob/master/Prediccion.png)
 
 En la documentación encontrará deficiones de cómo funciona Random Forest, pues, se usaba como segunda opción para entrenar el modelo. Usamos arboles de decisión, pero, no descartamos el uso de Random Forest.
 ### **Modelos de aprendizaje**
