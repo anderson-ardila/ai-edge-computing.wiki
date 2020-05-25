@@ -66,6 +66,8 @@ Existe un dataset para entrenamiento y otro para pruebas.
 Se recibe una señal ECG que es enviada por el módulo de IoT. La señal recibida es normalizada escogiendo el valor máximo absoluto y dividiendo todos los valores de la señal por este número. La señal se normaliza para que los valores queden entre 0 y 1, de esta manera la máquina puede realizar una mejor predicción.
 ![](https://www.degruyter.com/view/journals/cdbme/2/1/graphic/j_cdbme-2016-0054_fig_001.jpg)
 
+A continuación verá una imagen de la señal ECG que es recibida y la predicción que realiza el algoritmo:
+![](https://www.degruyter.com/view/journals/cdbme/2/1/graphic/j_cdbme-2016-0054_fig_001.jpg)
 
 En la documentación encontrará deficiones de cómo funciona Random Forest, pues, se usaba como segunda opción para entrenar el modelo. Usamos arboles de decisión, pero, no descartamos el uso de Random Forest.
 ### **Modelos de aprendizaje**
